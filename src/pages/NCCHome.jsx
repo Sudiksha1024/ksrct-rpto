@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
+import '../styles/rpto-home.css';
 
 export default function NCCHome() {
   const features = [
@@ -34,7 +35,7 @@ export default function NCCHome() {
   ];
 
   return (
-    <div>
+    <div className="rpto-home">
       {/* RPTO Hero Banner */}
 
       {/* Homepage Section Navigation */}
@@ -78,35 +79,35 @@ export default function NCCHome() {
         </div>
       </div>
 
-      {/* About RPTO */}
-      <section id="about-rpto" className="section">
-        <div className="container">
-          <h2 className="golden-heading">About RPTO</h2>
 
-          <p
-            style={{
-              fontSize: '1.05rem',
-              color: '#475569',
-              lineHeight: 1.8,
-              maxWidth: '950px',
-            }}
-          >
-            The Remote Pilot Training Organisation (RPTO) is an initiative
-            of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.
-            It aims to provide structured training in remotely piloted
-            aircraft systems and develop knowledge, practical skills and
-            awareness of safe drone operations.
-          </p>
+{/* About RPTO */}
+<section id="about-rpto" className="rpto-about-section">
+  <div className="container rpto-about-container">
 
-          <Link
-            to="/rpto/about"
-            className="btn btn-navy"
-            style={{ display: 'inline-block', marginTop: '20px' }}
-          >
-            Know More About Us
-          </Link>
-        </div>
-      </section>
+    <div className="rpto-about-content">
+      <h2 className="rpto-section-heading">About RPTO</h2>
+
+      <p className="rpto-about-text">
+        The Remote Pilot Training Organisation (RPTO) is an initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology. It aims to provide structured training in remotely piloted aircraft systems and develop knowledge, practical skills and awareness of safe drone operations.
+      </p>
+
+      <Link to="/rpto/about" className="rpto-ksrct-button">
+        Know More About Us
+      </Link>
+    </div>
+
+    <div className="rpto-about-image">
+      {/* Add your drone training image here */}
+      <img
+        src="/images/drone-training.jpg"
+        alt="Drone training at RPTO"
+      />
+    </div>
+
+  </div>
+</section>
+
+
 
       {/* Why Choose Us */}
       <section
