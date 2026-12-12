@@ -1,25 +1,23 @@
+
 import React from 'react';
 
-export default function Hero({ title, subtitle, imagePlaceholder, isAirWing }) {
+export default function Hero() {
   return (
     <section className="hero-banner">
       <div className="container">
         <div className="hero-banner-content">
+
           <div className="hero-tag">
-            {isAirWing ? 'National Cadet Corps ( NCC )' : 'National Cadet Corps (NCC) '}
+            5 TN AIR SQN TECH NCC
           </div>
 
           <h1 className="hero-title">
-            {title} -
-            UNITY AND DISCIPLINE
+            Remote Pilot Training Organisation (RPTO)
           </h1>
 
           <p className="hero-subtitle">
-            {subtitle ||
-              'Building Character, Leadership, Comradeship, and Selfless Service to the Nation.'}
+            India's First NCC RPTO
           </p>
-
-
 
         </div>
       </div>

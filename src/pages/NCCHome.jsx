@@ -1,151 +1,327 @@
+
 import React from 'react';
-import Breadcrumb from '../components/Breadcrumb';
-import Hero from '../components/Hero';
-import { nccInfo } from '../data/nccData';
+import { Link } from 'react-router-dom';
 
 export default function NCCHome() {
+  const features = [
+    {
+      title: 'Professional Drone Training',
+      description:
+        'Structured training to develop the knowledge and practical skills required for remote pilot operations.',
+    },
+    {
+      title: 'Experienced Instructors',
+      description:
+        'Learn under the guidance of qualified instructors and experienced aviation professionals.',
+    },
+    {
+      title: 'Practical Learning',
+      description:
+        'Understand drone operations through practical exposure, demonstrations and structured learning.',
+    },
+    {
+      title: 'NCC Initiative',
+      description:
+        'An initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.',
+    },
+  ];
+
+  const trainingHighlights = [
+    'Introduction to Remotely Piloted Aircraft Systems',
+    'Drone components and operating principles',
+    'Flight safety and operational procedures',
+    'Practical drone handling and flying',
+  ];
+
   return (
     <div>
-      <Breadcrumb />
+      {/* RPTO Hero Banner */}
 
-      {/* Hero Section */}
-      <Hero
-        title={nccInfo.title}
-        subtitle={nccInfo.heroSubtitle}
-        imagePlaceholder={nccInfo.heroImagePlaceholder}
-        isAirWing={false}
-      />
-
-      {/* About NCC Section */}
-      <section id="about" className="section">
-        <div className="container">
-          <div style={{ marginBottom: '24px' }}>
-            <h2 className="golden-heading">
-              National Cadet Corps (NCC) Overview
-            </h2>
-            <p style={{ fontSize: '1.05rem', color: '#475569', lineHeight: 1.7, maxWidth: '900px' }}>
-              The National Cadet Corps, initiated by the Ministry of Defence, grooms the youth of the country into disciplined, patriotic, and responsible citizens through structured training, leadership, and national integration.
-            </p>
-          </div>
-
-          {/* Ribbon / Medal Icon Points List (Matching Reference Image 4) */}
-          <ul className="ribbon-list">
-            <li className="ribbon-list-item">
-              <svg className="ribbon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <circle cx="12" cy="8" r="7"></circle>
-                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-              </svg>
-              <span>{nccInfo.about.introduction}</span>
-            </li>
-            <li className="ribbon-list-item">
-              <svg className="ribbon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <circle cx="12" cy="8" r="7"></circle>
-                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-              </svg>
-              <span><strong>Core Purpose:</strong> {nccInfo.about.purpose}</span>
-            </li>
-            <li className="ribbon-list-item">
-              <svg className="ribbon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <circle cx="12" cy="8" r="7"></circle>
-                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-              </svg>
-              <span><strong>Cadet Training & Leadership:</strong> {nccInfo.about.training}</span>
-            </li>
-            <li className="ribbon-list-item">
-              <svg className="ribbon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <circle cx="12" cy="8" r="7"></circle>
-                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-              </svg>
-              <span><strong>National Integration & Discipline:</strong> {nccInfo.about.nationalIntegration}</span>
-            </li>
-          </ul>
-
-
+      {/* Homepage Section Navigation */}
+      <div
+        style={{
+          background: '#f1f5f9',
+          padding: '14px 20px',
+          borderBottom: '1px solid #e2e8f0',
+        }}
+      >
+        <div
+          className="container"
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            flexWrap: 'wrap',
+            gap: '20px',
+          }}
+        >
+          {[
+            ['About RPTO', 'about-rpto'],
+            ['Why Choose Us', 'why-choose-us'],
+            ['Enroll', 'enroll'],
+            ['Training Program', 'training-overview'],
+            ['Why We Get License', 'why-license'],
+            ['Help Desk', 'help-desk'],
+          ].map(([label, id]) => (
+            <a
+              key={id}
+              href={`#${id}`}
+              style={{
+                color: '#123d68',
+                fontWeight: '600',
+                textDecoration: 'none',
+                fontSize: '0.9rem',
+              }}
+            >
+              {label}
+            </a>
+          ))}
         </div>
-      </section>
+      </div>
 
-      {/* Motto Visual Banner */}
-      <section id="motto" className="motto-banner">
+      {/* About RPTO */}
+      <section id="about-rpto" className="section">
         <div className="container">
-          <div className="motto-heading">OFFICIAL NCC MOTTO</div>
-          <div className="motto-text">UNITY AND DISCIPLINE</div>
-          <p style={{ maxWidth: '600px', margin: '0 auto', fontSize: '0.95rem', color: '#cbd5e1' }}>
-            Uniting cadets across all states, cultures, and backgrounds under one supreme pledge of selfless service and unyielding discipline.
-          </p>
-        </div>
-      </section>
+          <h2 className="golden-heading">About RPTO</h2>
 
-      {/* Aim & Objectives with Golden Heading & Ribbon Icons (Reference Image 4 Match) */}
-      <section className="section section-alt">
-        <div className="container">
-          <h2 className="golden-heading" style={{ textAlign: 'center', marginBottom: '8px' }}>
-            Aim & Objectives of NCC
-          </h2>
-          <p style={{ textAlign: 'center', color: '#64748b', marginBottom: '30px' }}>
-            Core character building and leadership parameters instilled in every cadet.
+          <p
+            style={{
+              fontSize: '1.05rem',
+              color: '#475569',
+              lineHeight: 1.8,
+              maxWidth: '950px',
+            }}
+          >
+            The Remote Pilot Training Organisation (RPTO) is an initiative
+            of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.
+            It aims to provide structured training in remotely piloted
+            aircraft systems and develop knowledge, practical skills and
+            awareness of safe drone operations.
           </p>
 
-          <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-            <ul className="ribbon-list">
-              {nccInfo.aimAndObjectives.map((obj, idx) => (
-                <li key={idx} className="ribbon-list-item">
-                  <svg className="ribbon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <circle cx="12" cy="8" r="7"></circle>
-                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-                  </svg>
-                  <span><strong>{obj.title}:</strong> {obj.description}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <Link
+            to="/rpto/about"
+            className="btn btn-navy"
+            style={{ display: 'inline-block', marginTop: '20px' }}
+          >
+            Know More About Us
+          </Link>
         </div>
       </section>
 
-      {/* Resources Links */}
-      <section id="resources" className="section">
+      {/* Why Choose Us */}
+      <section
+        id="why-choose-us"
+        className="section section-alt"
+      >
         <div className="container">
-          <h2 className="golden-heading" style={{ marginBottom: '16px' }}>
-            NCC Resources & Documents
+          <h2
+            className="golden-heading"
+            style={{ textAlign: 'center' }}
+          >
+            Why Choose Our RPTO?
           </h2>
+
+          <p
+            style={{
+              textAlign: 'center',
+              color: '#64748b',
+              marginBottom: '35px',
+            }}
+          >
+            Building practical knowledge and responsible drone pilots.
+          </p>
 
           <div className="card-grid">
-            {nccInfo.resources.map((res, idx) => (
-              <div key={idx} className="official-card">
-                <span className="badge badge-navy" style={{ marginBottom: '8px' }}>{res.category}</span>
-                <h3 style={{ fontSize: '1.15rem', color: '#041836', margin: '8px 0' }}>{res.title}</h3>
-                <p style={{ fontSize: '0.9rem', color: '#64748b', marginBottom: '16px' }}>{res.description}</p>
-                <a href="#study-materials" className="btn btn-outline btn-sm">
-                  {res.linkText} →
-                </a>
+            {features.map((feature) => (
+              <div className="official-card" key={feature.title}>
+                <h3
+                  style={{
+                    color: '#041836',
+                    fontSize: '1.15rem',
+                    marginBottom: '12px',
+                  }}
+                >
+                  {feature.title}
+                </h3>
+
+                <p
+                  style={{
+                    color: '#64748b',
+                    lineHeight: 1.7,
+                  }}
+                >
+                  {feature.description}
+                </p>
               </div>
             ))}
+          </div>
+
+          <div style={{ textAlign: 'center', marginTop: '30px' }}>
+            <Link
+              to="/rpto/training-program"
+              className="btn btn-navy"
+            >
+              Explore Training Program
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* NCC Portal Quick Access */}
-      <section id="portal" className="section section-alt">
+      {/* Enroll */}
+      <section id="enroll" className="section">
+        <div className="container" style={{ textAlign: 'center' }}>
+          <h2 className="golden-heading">Start Your Drone Training Journey</h2>
+
+          <p
+            style={{
+              color: '#475569',
+              maxWidth: '750px',
+              margin: '15px auto 25px',
+              lineHeight: 1.8,
+            }}
+          >
+            Interested in learning about drone technology and remote pilot
+            operations? Explore our training opportunities and enrolment
+            process.
+          </p>
+
+          <Link
+            to="/rpto/enroll"
+            className="btn btn-navy"
+          >
+            Enroll Now
+          </Link>
+        </div>
+      </section>
+
+      {/* Training Overview */}
+      <section
+        id="training-overview"
+        className="section section-alt"
+      >
         <div className="container">
-          <h2 className="golden-heading" style={{ textAlign: 'center', marginBottom: '20px' }}>
-            NCC Portal Quick Access
+          <h2 className="golden-heading">About Our Training Program</h2>
+
+          <p
+            style={{
+              color: '#475569',
+              lineHeight: 1.8,
+              maxWidth: '900px',
+            }}
+          >
+            Our training program introduces participants to remotely
+            piloted aircraft systems, drone technology, operational
+            procedures and practical flying skills. Detailed course
+            information will be available on the Training Program page.
+          </p>
+
+          <ul className="ribbon-list">
+            {trainingHighlights.map((item) => (
+              <li className="ribbon-list-item" key={item}>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <Link
+            to="/rpto/training-program"
+            className="btn btn-navy"
+            style={{ display: 'inline-block', marginTop: '20px' }}
+          >
+            View Full Training Program
+          </Link>
+        </div>
+      </section>
+
+      {/* Why We Get License */}
+      <section id="why-license" className="section">
+        <div className="container">
+          <h2 className="golden-heading">
+            Why We Get License
           </h2>
 
-          <div className="portal-grid">
-            {nccInfo.portalAccess.map((item, idx) => (
-              <div key={idx} className="portal-card">
-                <div className="portal-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                    <polyline points="14 2 14 8 20 8"></polyline>
-                  </svg>
-                </div>
-                <h3 style={{ fontSize: '1.1rem', color: '#041836' }}>{item.title}</h3>
-                <p style={{ fontSize: '0.85rem', color: '#64748b' }}>{item.desc}</p>
-                <a href={item.path} className="btn btn-navy btn-sm" style={{ width: '100%' }}>
-                  ACCESS PORTAL
+          <p
+            style={{
+              color: '#475569',
+              lineHeight: 1.8,
+              maxWidth: '950px',
+            }}
+          >
+            Licensing and regulatory compliance are important for
+            ensuring safe, responsible and authorised drone operations.
+            This section will present the official RPTO licensing
+            information and the supporting details provided by the
+            organisation.
+          </p>
+        </div>
+      </section>
+
+      {/* Help Desk */}
+      <section
+        id="help-desk"
+        className="section section-alt"
+      >
+        <div className="container">
+          <h2
+            className="golden-heading"
+            style={{ textAlign: 'center' }}
+          >
+            Help Desk
+          </h2>
+
+          <p
+            style={{
+              textAlign: 'center',
+              color: '#64748b',
+              marginBottom: '30px',
+            }}
+          >
+            Have questions about our training programs or enrolment?
+            Contact our RPTO team.
+          </p>
+
+          <div
+            className="card-grid"
+            style={{ maxWidth: '900px', margin: '0 auto' }}
+          >
+            <div className="official-card">
+              <h3 style={{ color: '#041836' }}>Contact Information</h3>
+
+              <p style={{ color: '#475569', lineHeight: 1.9 }}>
+                <strong>Unit:</strong> 5 TN Air Sqn Tech NCC, Salem
+                <br />
+                <strong>Institution:</strong> K.S. Rangasamy College of Technology
+                <br />
+                <strong>Location:</strong> Tiruchengode, Namakkal, Tamil Nadu
+                <br />
+                <strong>Email:</strong>{' '}
+                <a href="mailto:airnccksrct@gmail.com">
+                  airnccksrct@gmail.com
                 </a>
-              </div>
-            ))}
+              </p>
+            </div>
+
+            <div className="official-card">
+              <h3 style={{ color: '#041836' }}>Need Assistance?</h3>
+
+              <p
+                style={{
+                  color: '#64748b',
+                  lineHeight: 1.8,
+                  marginBottom: '20px',
+                }}
+              >
+                For enquiries regarding training, eligibility and
+                enrolment, send your questions to the RPTO team.
+              </p>
+
+              <a
+                href="mailto:airnccksrct@gmail.com?subject=RPTO%20Enquiry"
+                className="btn btn-navy"
+              >
+                Contact RPTO
+              </a>
+            </div>
           </div>
         </div>
       </section>

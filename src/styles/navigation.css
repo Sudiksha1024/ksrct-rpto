@@ -1,10 +1,74 @@
-/* Navigation & Breadcrumb Styles - Reference Website Alignment */
+
+/* =========================================
+   RPTO MAIN NAVIGATION
+   ========================================= */
 
 .main-nav {
-  display: none; /* In reference site, main nav is directly in header */
+  display: block;
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+  z-index: 100;
 }
 
-/* Breadcrumbs Section */
+.nav-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.nav-item {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 15px;
+  color: #263238;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #c18b45;
+}
+
+.nav-link.active {
+  color: #263238;
+  border-bottom: 2px solid #c18b45;
+}
+
+/* Hide unnecessary icons in the RPTO navigation */
+
+.nav-link svg {
+  display: none;
+}
+
+/* =========================================
+   BREADCRUMB STYLES
+   ========================================= */
+
 .breadcrumb-section {
   background-color: #f1f5f9;
   padding: 10px 0;
@@ -36,12 +100,16 @@
   font-weight: 600;
 }
 
-/* Mobile Drawer Navigation */
+/* =========================================
+   MOBILE DRAWER NAVIGATION
+   ========================================= */
+
 .mobile-nav-drawer {
   position: fixed;
   top: 0;
   right: 0;
   width: 280px;
+  max-width: 85vw;
   height: 100vh;
   background-color: var(--color-navy);
   color: var(--color-white);
@@ -60,10 +128,7 @@
 
 .drawer-overlay {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
+  inset: 0;
   background-color: rgba(0, 0, 0, 0.5);
   z-index: 999;
 }
@@ -110,4 +175,36 @@
 .mobile-nav-link.active {
   background-color: var(--color-royal-blue);
   color: var(--color-white);
+}
+
+/* =========================================
+   RESPONSIVE NAVIGATION
+   ========================================= */
+
+@media (max-width: 900px) {
+  .nav-container {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-list {
+    justify-content: flex-start;
+    width: max-content;
+  }
+
+  .nav-link {
+    padding: 16px 12px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-link {
+    padding: 14px 10px;
+    font-size: 0.78rem;
+  }
 }

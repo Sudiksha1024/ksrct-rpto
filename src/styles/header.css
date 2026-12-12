@@ -1,174 +1,266 @@
-/* Header Styles - Reference Website Match (KSRCT Inspired) */
 
-/* Top Dark Header Bar */
-.top-bar {
-  background-color: var(--color-navy-dark);
-  color: #e2e8f0;
-  padding: 8px 0;
-  font-size: 0.825rem;
-  border-bottom: 2px solid var(--color-orange);
+/* =========================================
+   KSRCT OFFICIAL HEADER
+   ========================================= */
+
+.ksrct-header {
+  width: 100%;
+  background: #ffffff;
+  position: relative;
+  z-index: 500;
+  font-family: Arial, sans-serif;
 }
 
-.top-bar-content {
+/* TOP INFORMATION BAR */
+
+.ksrct-topbar {
+  background: #061a3f;
+  color: #ffffff;
+  min-height: 30px;
+  font-size: 11px;
+}
+
+.ksrct-topbar-inner {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 6px 20px;
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  align-items: center;
+  gap: 15px;
 }
 
-.top-bar-left {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 700;
-  color: var(--color-orange);
+.ksrct-tnea {
+  white-space: nowrap;
+  font-weight: 600;
 }
 
-.top-bar-ticker {
+.ksrct-tnea strong {
+  color: #e9a94d;
+}
+
+.ksrct-announcement {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #e2e8f0;
-  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.badge-new {
-  background-color: #ef4444;
+.ksrct-new {
+  background: #ed2945;
   color: #ffffff;
-  font-size: 0.65rem;
-  font-weight: 800;
-  padding: 2px 6px;
+  padding: 3px 7px;
   border-radius: 3px;
-  letter-spacing: 0.5px;
+  font-size: 9px;
+  font-weight: 700;
 }
 
-.top-bar-socials {
+.ksrct-socials {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
-.top-bar-socials a {
-  color: #cbd5e1;
-  display: flex;
-  align-items: center;
-  transition: var(--transition);
+.ksrct-socials a {
+  color: #dce5f5;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-.top-bar-socials a:hover {
-  color: var(--color-orange);
+/* MAIN WHITE HEADER */
+
+.ksrct-main-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  min-height: 68px;
 }
 
-/* Main White Header Bar */
-.main-header {
-  background-color: var(--color-white);
-  color: var(--color-text-dark);
-  padding: 16px 0;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-  position: relative;
-  z-index: 100;
-}
-
-.header-container {
+.ksrct-header-inner {
+  max-width: 1500px;
+  min-height: 68px;
+  padding: 8px 20px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 20px;
 }
 
-.header-brand {
+/* COLLEGE BRAND */
+
+.ksrct-brand {
   display: flex;
   align-items: center;
-  gap: 16px;
-  text-decoration: none !important;
+  gap: 10px;
+  flex-shrink: 0;
+  text-decoration: none;
 }
 
-.logo-placeholder {
-  width: 56px;
-  height: 56px;
-  background-color: var(--color-white);
-  border: 2px solid var(--color-navy);
-  border-radius: 50%;
+.ksrct-logo {
+  width: 260px;
+  height: 55px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
+}
+.ksrct-brand {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 2px;
-  font-size: 0.65rem;
-  font-weight: bold;
-  color: var(--color-navy);
-  text-align: center;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+  text-decoration: none;
 }
 
-.header-titles {
+@media (max-width: 480px) {
+  .ksrct-logo {
+    width: 210px;
+    height: 48px;
+  }
+} 
+
+.ksrct-brand-text {
   display: flex;
   flex-direction: column;
-}
-
-.header-title-main {
-  font-size: 1.4rem;
-  font-weight: 800;
-  color: var(--color-royal-blue);
   line-height: 1.1;
-  letter-spacing: 0.5px;
 }
 
-.header-title-sub {
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
-  font-weight: 500;
-  margin-top: 2px;
+.ksrct-brand-text h2,
+.ksrct-brand-text h3 {
+  margin: 0;
+  color: #164b87;
+  font-size: 11px;
+  font-weight: 800;
 }
 
-/* Header Navigation Links on White Header */
-.header-nav-list {
+.ksrct-brand-text span {
+  color: #a87937;
+  font-size: 7px;
+  margin-top: 3px;
+  letter-spacing: 0.4px;
+}
+
+/* DESKTOP COLLEGE NAVIGATION */
+
+.ksrct-desktop-nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ksrct-desktop-nav ul {
   display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: flex-end;
   list-style: none;
-  margin: 0;
   padding: 0;
+  margin: 0;
+  gap: 2px;
 }
 
-.header-nav-item {
-  position: relative;
+.ksrct-desktop-nav li {
+  flex-shrink: 0;
 }
 
-.header-nav-link {
+.ksrct-desktop-nav a {
   display: flex;
   align-items: center;
   gap: 4px;
-  padding: 8px 14px;
-  color: #334155;
-  font-weight: 600;
-  font-size: 0.9rem;
-  text-decoration: none !important;
-  border-radius: var(--border-radius-sm);
-  transition: var(--transition);
+  padding: 9px 6px;
+  color: #555555;
+  font-size: 9px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
 }
 
-.header-nav-link:hover,
-.header-nav-link.active {
-  color: var(--color-royal-blue);
-  background-color: #f0f7ff;
+.ksrct-desktop-nav a:hover {
+  color: #c18b45;
 }
 
-.header-nav-link.air-wing-link {
-  color: var(--color-royal-blue);
-  font-weight: 700;
+.ksrct-dropdown-arrow {
+  color: #888888;
+  font-size: 12px;
 }
 
-.dropdown-arrow {
-  font-size: 0.75rem;
-  color: #64748b;
-}
+/* MOBILE MENU BUTTON */
 
-/* Mobile Hamburger Toggle */
-.mobile-menu-toggle {
+.ksrct-mobile-toggle {
   display: none;
   background: none;
-  border: 1px solid var(--color-border);
-  color: var(--color-navy);
-  padding: 8px;
-  border-radius: var(--border-radius-sm);
+  border: none;
+  font-size: 25px;
+  color: #164b87;
   cursor: pointer;
+}
+
+/* MOBILE NAVIGATION */
+
+.ksrct-mobile-nav {
+  display: none;
+  flex-direction: column;
+  background: #ffffff;
+  border-top: 1px solid #eeeeee;
+  padding: 10px 20px;
+}
+
+.ksrct-mobile-nav a {
+  padding: 12px 5px;
+  color: #334155;
+  font-size: 14px;
+  text-decoration: none;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .ksrct-desktop-nav a {
+    font-size: 8px;
+    padding: 8px 4px;
+  }
+
+  .ksrct-brand-text h2,
+  .ksrct-brand-text h3 {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 850px) {
+  .ksrct-desktop-nav {
+    display: none;
+  }
+
+  .ksrct-mobile-toggle {
+    display: block;
+  }
+
+  .ksrct-mobile-nav {
+    display: flex;
+  }
+
+  .ksrct-announcement {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .ksrct-topbar-inner {
+    padding: 6px 12px;
+  }
+
+  .ksrct-socials {
+    gap: 8px;
+  }
+
+  .ksrct-brand-text h2,
+  .ksrct-brand-text h3 {
+    font-size: 9px;
+  }
+
+  .ksrct-logo {
+    width: 38px;
+    height: 38px;
+  }
 }
