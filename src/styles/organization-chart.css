@@ -1,0 +1,229 @@
+
+/* Organization Chart Page */
+
+.organization-page {
+  font-family: inherit;
+  color: #26364a;
+}
+
+.organization-banner {
+  background: linear-gradient(120deg, #061d49, #0756a4);
+  color: #ffffff;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.organization-banner span {
+  color: #f5a044;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.organization-banner h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+
+.organization-banner p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.organization-section {
+  padding: 65px 0 80px;
+  background: #f7f8fb;
+}
+
+.organization-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.organization-heading > span {
+  color: #e87520;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.organization-heading h2 {
+  color: #17365f;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.organization-heading p {
+  color: #667085;
+  line-height: 1.7;
+}
+
+.organization-tree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.organization-root,
+.organization-level {
+  width: min(100%, 560px);
+  text-align: center;
+  background: #30234f;
+  color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(20, 30, 60, 0.12);
+}
+
+.organization-root {
+  border-top: 5px solid #e87520;
+}
+
+.organization-root h2 {
+  margin: 0 0 8px;
+  font-size: 23px;
+}
+
+.organization-root h3 {
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.organization-root p {
+  color: #f5c66b;
+  font-weight: 600;
+  margin: 0;
+}
+
+.organization-level span {
+  color: #f5c66b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.organization-level h3 {
+  margin: 10px 0 0;
+  font-size: 19px;
+}
+
+.organization-connector {
+  width: 3px;
+  height: 35px;
+  background: #e87520;
+}
+
+.organization-rpi-heading {
+  background: #30234f;
+  color: white;
+  padding: 10px 45px;
+  border-radius: 35px;
+  text-align: center;
+  margin: 0 0 35px;
+}
+
+.organization-rpi-heading h3 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.organization-rpi-heading p {
+  font-size: 11px;
+  margin: 2px 0 0;
+  color: #f5c66b;
+}
+
+.organization-instructors {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.organization-instructor-card {
+  background: #30234f;
+  color: #fff;
+  border-radius: 12px;
+  padding: 25px 15px;
+  text-align: center;
+  border-bottom: 5px solid #e87520;
+  box-shadow: 0 5px 18px rgba(20, 30, 60, 0.12);
+}
+
+
+/* Organization Member Photographs */
+
+.organization-person-photo {
+  width: 100px;
+  height: 115px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  margin: 0 auto 16px;
+  border: 4px solid #f5c66b;
+  border-radius: 9px;
+  background: #e9eaf0;
+}
+
+/* Leadership photographs */
+
+.organization-level .organization-person-photo {
+  width: 90px;
+  height: 100px;
+}
+
+/* Instructor photographs */
+
+.organization-instructor-card .organization-person-photo {
+  width: 105px;
+  height: 120px;
+}
+
+
+.organization-instructor-card > span {
+  color: #f5c66b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.organization-instructor-card h3 {
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 10px 0 0;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+  .organization-banner {
+  padding: 28px 18px;
+}
+  .organization-banner h1 {
+    font-size: 28px;
+  }
+
+  .organization-heading h2 {
+    font-size: 24px;
+  }
+
+  .organization-instructors {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    gap: 20px;
+  }
+
+  .organization-root,
+  .organization-level {
+    padding: 20px 14px;
+  }
+
+  .organization-root h2 {
+    font-size: 20px;
+  }
+
+  .organization-level h3 {
+    font-size: 17px;
+  }
+}

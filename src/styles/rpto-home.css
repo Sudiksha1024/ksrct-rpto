@@ -12,7 +12,7 @@
   --ksrct-text: #172033;
   --ksrct-muted: #606b7a;
 
-  font-family: "Poppins", Arial, sans-serif;
+  font-family: inherit;
   color: var(--ksrct-text);
   background: var(--ksrct-white);
 }
@@ -176,5 +176,899 @@
 
   .rpto-about-image {
     height: 260px;
+  }
+}
+
+/* WHY CHOOSE OUR RPTO */
+
+.rpto-why-section {
+  background: #f7f8fa;
+  padding: 55px 0 60px;
+}
+
+.rpto-why-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.rpto-why-heading h2 {
+  color: #ed922f;
+  font-size: 27px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.rpto-why-heading p {
+  color: #333333;
+  font-size: 16px;
+  margin: 0;
+}
+
+
+
+/* WHY CHOOSE US - FEATURE CARDS */
+
+.rpto-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.rpto-feature-card {
+  display: block;
+  position: relative;
+  background: #ffffff;
+  padding: 30px;
+  border: 1px solid #e2e5e9;
+  border-left: 4px solid #ed922f;
+  border-radius: 5px;
+  text-decoration: none !important;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.rpto-feature-card:hover {
+  transform: translateY(-5px);
+  border-left-color: #0756a4;
+  box-shadow: 0 8px 22px rgba(6, 29, 73, 0.10);
+}
+
+.rpto-feature-card h3 {
+  color: #061d49;
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.rpto-feature-card p {
+  color: #444444;
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0 0 20px;
+}
+
+.rpto-feature-link {
+  display: inline-block;
+  color: #0756a4;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.rpto-feature-card:hover .rpto-feature-link {
+  color: #ed922f;
+}
+
+.rpto-why-action {
+  text-align: center;
+  margin-top: 32px;
+}
+
+@media (max-width: 650px) {
+  .rpto-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rpto-feature-card {
+    padding: 24px;
+  }
+}
+
+/* ENROLL SECTION */
+
+.rpto-enroll-section {
+  background: #061d49;
+  padding: 65px 0;
+  overflow: hidden;
+}
+
+.rpto-enroll-section .container {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.rpto-enroll-content {
+  max-width: 700px;
+}
+
+.rpto-enroll-label {
+  display: inline-block;
+  color: #ed922f;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.rpto-enroll-content h2 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.rpto-enroll-content p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.rpto-enroll-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  background: #ed922f;
+  color: #061d49 !important;
+  padding: 13px 25px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.rpto-enroll-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.rpto-enroll-decoration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rpto-enroll-circle {
+  width: 230px;
+  height: 230px;
+  border: 3px solid #ed922f;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  color: #ffffff;
+  box-shadow: 0 0 0 15px rgba(237, 146, 47, 0.10);
+}
+
+.rpto-enroll-circle span {
+  color: #ed922f;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.rpto-enroll-circle strong {
+  font-size: 23px;
+  line-height: 1.3;
+}
+
+.rpto-enroll-circle small {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .rpto-enroll-section {
+    padding: 45px 0;
+  }
+
+  .rpto-enroll-section .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .rpto-enroll-content {
+    margin: 0 auto;
+  }
+
+  .rpto-enroll-content h2 {
+    font-size: 26px;
+  }
+
+  .rpto-enroll-decoration {
+    margin-top: 15px;
+  }
+
+  .rpto-enroll-circle {
+    width: 190px;
+    height: 190px;
+  }
+}
+
+/* TRAINING PROGRAM - KSRCT THEME */
+
+.rpto-training-section {
+  background: #ffffff;
+  padding: 65px 0 75px;
+}
+
+.rpto-training-header {
+  margin-bottom: 85px;
+  max-width: 520px;
+}
+
+.rpto-training-header > span {
+  display: block;
+  color: #061d49;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.rpto-training-header h2 {
+  color: #ed922f;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.rpto-training-header h2 strong {
+  color: #0866cc;
+  font-weight: 600;
+}
+
+.rpto-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  position: relative;
+  gap: 0;
+}
+
+.rpto-timeline::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: #d9e5f5;
+}
+
+.rpto-timeline-item {
+  position: relative;
+  z-index: 1;
+  padding: 0 25px;
+}
+
+.rpto-timeline-marker {
+  width: 52px;
+  height: 52px;
+  border: 2px solid #0866cc;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0866cc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 58px;
+  transition: 0.2s ease;
+}
+
+.rpto-timeline-item:hover .rpto-timeline-marker {
+  background: #0866cc;
+  color: #ffffff;
+}
+
+.rpto-timeline-content h3 {
+  color: #061d49;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 17px;
+}
+
+.rpto-timeline-content p {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 25px;
+}
+
+.rpto-timeline-content a {
+  color: #0866cc;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rpto-timeline-content a span {
+  margin-left: 8px;
+  font-size: 19px;
+}
+
+.rpto-timeline-content a:hover {
+  color: #ed922f;
+}
+
+@media (max-width: 768px) {
+  .rpto-training-section {
+    padding: 45px 0;
+  }
+
+  .rpto-training-header {
+    margin-bottom: 45px;
+  }
+
+  .rpto-training-header h2 {
+    font-size: 30px;
+  }
+
+  .rpto-timeline {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .rpto-timeline::before {
+    top: 20px;
+    bottom: 20px;
+    left: 25px;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+
+  .rpto-timeline-item {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .rpto-timeline-marker {
+    margin-bottom: 0;
+  }
+
+  .rpto-timeline-content h3 {
+    margin-bottom: 10px;
+  }
+}
+
+/* WHY WE GET LICENSE */
+
+.rpto-license-section {
+  background: #eaeaea;
+  padding: 70px 0 80px;
+}
+
+.rpto-license-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.rpto-license-heading > span {
+  color: #0756a4;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.rpto-license-heading h2 {
+  color: #ed922f;
+  font-size: 38px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.rpto-license-heading h2 strong {
+  color: #0756a4;
+}
+
+.rpto-license-heading p {
+  color: #444444;
+  font-size: 16px;
+}
+
+.rpto-license-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.rpto-license-card {
+  position: relative;
+  min-height: 285px;
+  padding: 25px 20px;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.rpto-license-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(6, 29, 73, 0.12);
+}
+
+.rpto-license-icon {
+  font-size: 35px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.rpto-license-number {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.rpto-license-card h3 {
+  color: #061d49;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 15px;
+}
+
+.rpto-license-card p {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* KSRCT-inspired card colours */
+
+.license-card-one {
+  background: #f9f3ef;
+}
+.license-card-one .rpto-license-icon,
+.license-card-one .rpto-license-number {
+  color: #d88958;
+}
+
+.license-card-two {
+  background: #edf2fc;
+}
+.license-card-two .rpto-license-icon,
+.license-card-two .rpto-license-number {
+  color: #3979dc;
+}
+
+.license-card-three {
+  background: #edf5f2;
+}
+.license-card-three .rpto-license-icon,
+.license-card-three .rpto-license-number {
+  color: #4b9c91;
+}
+
+.license-card-four {
+  background: #fff0f2;
+}
+.license-card-four .rpto-license-icon,
+.license-card-four .rpto-license-number {
+  color: #e66b83;
+}
+
+.license-card-five {
+  background: #faf5e9;
+}
+.license-card-five .rpto-license-icon,
+.license-card-five .rpto-license-number {
+  color: #e5a33e;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .rpto-license-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .rpto-license-section {
+    padding: 45px 0;
+  }
+
+  .rpto-license-heading h2 {
+    font-size: 29px;
+  }
+
+  .rpto-license-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .rpto-license-card {
+    min-height: 260px;
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .rpto-license-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rpto-license-card {
+    min-height: auto;
+  }
+}
+
+/* HELP DESK SECTION */
+
+.rpto-help-section {
+  background: #f7f8fa;
+  padding: 70px 0 80px;
+}
+
+.rpto-help-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.rpto-help-heading h2 {
+  color: #ed922f;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.rpto-help-heading p {
+  color: #555555;
+  font-size: 16px;
+}
+
+.rpto-help-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 45px;
+  align-items: start;
+}
+
+/* CALLBACK FORM */
+
+.rpto-help-form {
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #e1e5eb;
+  border-radius: 5px;
+}
+
+.rpto-help-form h3 {
+  color: #061d49;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.rpto-help-subtitle {
+  color: #777777;
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.rpto-form-group {
+  margin-bottom: 18px;
+}
+
+.rpto-form-group label {
+  display: block;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.rpto-form-group input,
+.rpto-form-group select,
+.rpto-form-group textarea {
+  display: block;
+  width: 100%;
+  padding: 14px 15px;
+  background: #f3f4f6;
+  border: 1px solid #e2e5e9;
+  border-radius: 4px;
+  color: #172033;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.rpto-form-group input:focus,
+.rpto-form-group select:focus,
+.rpto-form-group textarea:focus {
+  border-color: #0866cc;
+  background: #ffffff;
+}
+
+.rpto-form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.rpto-help-submit {
+  width: 100%;
+  padding: 14px 20px;
+  background: #061d49;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* CONTACT INFORMATION */
+
+.rpto-help-contact {
+  padding: 25px 10px;
+}
+
+.rpto-contact-label {
+  color: #0866cc;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.rpto-help-contact h3 {
+  color: #061d49;
+  font-size: 30px;
+  font-weight: 600;
+  margin: 16px 0;
+}
+
+.rpto-help-contact > p {
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.rpto-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.rpto-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  background: #eaf2fc;
+  color: #0866cc;
+  border-radius: 50%;
+  font-size: 21px;
+}
+
+.rpto-contact-item h4 {
+  color: #061d49;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.rpto-contact-item p,
+.rpto-contact-item a {
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.6;
+  text-decoration: none;
+  margin: 0;
+}
+
+.rpto-contact-item a:hover {
+  color: #0866cc;
+}
+
+.rpto-contact-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 13px 23px;
+  background: #061d49;
+  color: #ffffff !important;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.rpto-contact-button:hover {
+  background: #0866cc;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .rpto-help-section {
+    padding: 45px 0;
+  }
+
+  .rpto-help-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .rpto-help-form {
+    padding: 23px;
+  }
+
+  .rpto-help-contact {
+    padding: 20px 5px;
+  }
+
+  .rpto-help-heading h2 {
+    font-size: 28px;
+  }
+}
+
+/* Day-wise Training Schedule Cards */
+
+.training-schedule-group {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 28px 32px;
+  background: #ffffff;
+  border: 1px solid #e4eaf2;
+  border-left: 5px solid #ed922f;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(6, 29, 73, 0.07);
+  text-align: left;
+  scroll-margin-top: 30px;
+}
+
+.training-schedule-group h3 {
+  color: #061d49;
+  font-size: 21px;
+  margin: 0 0 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.training-schedule-group ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.training-schedule-group li {
+  position: relative;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: #f5f8fc;
+  border-radius: 6px;
+  color: #45546a;
+  line-height: 1.6;
+}
+
+.training-schedule-group li::before {
+  content: "✓";
+  color: #0756a4;
+  font-weight: 700;
+  margin-right: 12px;
+}
+
+.training-schedule-group li strong {
+  color: #061d49;
+}
+
+.training-syllabus-note {
+  max-width: 900px;
+  margin: 30px auto 0;
+  padding: 18px 24px;
+  background: #fff4e6;
+  border-radius: 8px;
+  color: #75420e;
+  text-align: center;
+  border: 1px solid #f5d5ad;
+}
+
+@media (max-width: 600px) {
+  .training-schedule-group {
+    padding: 22px 17px;
+    margin: 22px auto;
+  }
+
+  .training-schedule-group h3 {
+    font-size: 18px;
+  }
+}
+/* Inverted Triangle Schedule Layout */
+
+.training-schedule-group {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.training-schedule-group:nth-of-type(2),
+.training-schedule-group:nth-of-type(3) {
+  min-width: 0;
+}
+
+.training-schedule-section .container {
+  display: flex;
+  flex-direction: column;
+}
+
+.training-schedule-section .training-page-heading {
+  width: 100%;
+}
+
+.training-schedule-section .training-schedule-group:nth-of-type(2),
+.training-schedule-section .training-schedule-group:nth-of-type(3) {
+  width: calc(50% - 12px);
+}
+
+.training-schedule-section .training-schedule-group:nth-of-type(4) {
+  width: 65%;
+  align-self: center;
+}
+
+@media (min-width: 768px) {
+  .training-schedule-section .container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .training-schedule-section .training-page-heading,
+  .training-schedule-section .training-syllabus-note {
+    grid-column: 1 / -1;
+  }
+
+  .training-schedule-section .training-schedule-group {
+    width: 100% !important;
+    margin: 0;
+  }
+
+  .training-schedule-section .training-schedule-group:nth-of-type(4) {
+    grid-column: 1 / -1;
+    width: 65% !important;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .training-schedule-section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .training-schedule-section .training-schedule-group {
+    width: 100% !important;
   }
 }

@@ -12,8 +12,13 @@ import Header from './components/Header';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
-
+import TrainingProgram from './pages/RPTOTrainingProgram';
 import NCCHome from './pages/NCCHome';
+import HelpDesk from './components/HelpDesk';
+import Enroll from './pages/Enroll';
+import About from './pages/About';
+import OrganizationChart from './pages/OrganizationChart';
+import News from './pages/News';
 
 // Styles
 import './styles/global.css';
@@ -89,24 +94,23 @@ export default function App() {
             />
 
             <Route
-              path="/rpto/training-program"
-              element={<ComingSoon title="Training Program" />}
-            />
+  path="/rpto/training-program"
+  element={<TrainingProgram />}
+/>
 
             <Route
-              path="/rpto/enroll"
-              element={<ComingSoon title="Enroll" />}
-            />
+  path="/rpto/enroll"
+  element={<Enroll />}
+/>
+            <Route
+  path="/rpto/about"
+  element={<About />}
+/>
 
             <Route
-              path="/rpto/about"
-              element={<ComingSoon title="About RPTO" />}
-            />
-
-            <Route
-              path="/rpto/organization-chart"
-              element={<ComingSoon title="Organization Chart" />}
-            />
+  path="/rpto/organization-chart"
+  element={<OrganizationChart />}
+/>
 
             <Route
               path="/rpto/student-login"
@@ -114,9 +118,9 @@ export default function App() {
             />
 
             <Route
-              path="/rpto/news"
-              element={<ComingSoon title="News & Updates" />}
-            />
+  path="/rpto/news"
+  element={<News />}
+/>
 
             <Route
               path="*"
@@ -124,7 +128,7 @@ export default function App() {
             />
           </Routes>
         </main>
-
+<HelpDesk />
         <Footer />
       </div>
     </BrowserRouter>

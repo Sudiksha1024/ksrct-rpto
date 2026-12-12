@@ -1,0 +1,409 @@
+
+/* =====================================
+   ABOUT RPTO PAGE
+===================================== */
+
+.about-page {
+  font-family: inherit;
+  color: #17243a;
+  background: #ffffff;
+}
+
+.about-anchor {
+  scroll-margin-top: 115px;
+}
+
+/* Page Banner */
+
+.about-banner {
+  background: linear-gradient(120deg, #061d49, #0756a4);
+  color: #ffffff;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.about-banner span {
+  display: inline-block;
+  color: #ed922f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.about-banner h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.about-banner p {
+  color: #dce7f7;
+  font-size: 17px;
+  margin: 0;
+}
+
+/* Secondary Navigation */
+
+.about-subnav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(6, 29, 73, 0.08);
+}
+
+.about-subnav-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.about-subnav a {
+  flex-shrink: 0;
+  color: #061d49;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px 14px;
+  border-radius: 5px;
+  transition: 0.2s ease;
+}
+
+.about-subnav a:hover {
+  background: #fff1df;
+  color: #c46b12;
+}
+
+/* Common Section Heading */
+
+.about-section-label {
+  display: inline-block;
+  color: #ed922f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  margin-bottom: 12px;
+}
+
+.about-page h2 {
+  color: #061d49;
+  font-size: 30px;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.about-section-heading p {
+  color: #657187;
+  line-height: 1.7;
+}
+
+/* About RPTO */
+
+.about-intro-section {
+  padding: 75px 0;
+  background: #ffffff;
+}
+
+.about-intro-section p,
+.about-ncc-section p {
+  max-width: 850px;
+  color: #657187;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* About NCC */
+
+.about-ncc-section {
+  padding: 65px 0;
+  background: #f7f9fc;
+}
+
+.about-ncc-section h2 {
+  margin-bottom: 25px;
+}
+
+.about-info-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  border-left: 5px solid #ed922f;
+  box-shadow: 0 6px 22px rgba(6, 29, 73, 0.07);
+}
+
+.about-info-card p {
+  margin: 0;
+}
+
+/* Vision, Mission and Objectives */
+
+.about-vision-section {
+  padding: 75px 0;
+  background: #ffffff;
+}
+
+.about-vmo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-vmo-card {
+  padding: 30px 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #ed922f;
+  border-radius: 12px;
+  box-shadow: 0 7px 24px rgba(6, 29, 73, 0.07);
+  transition: transform 0.25s ease;
+}
+
+.about-vmo-card:hover {
+  transform: translateY(-5px);
+}
+
+.about-vmo-card > span,
+.about-training-card > span {
+  color: #ed922f;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.about-vmo-card h3,
+.about-training-card h3 {
+  color: #061d49;
+  font-size: 20px;
+  margin: 15px 0 12px;
+}
+
+.about-vmo-card p,
+.about-vmo-card li,
+.about-training-card p {
+  color: #657187;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-vmo-card ul {
+  padding-left: 19px;
+}
+
+/* Achievements */
+
+
+/* Achievement Zigzag Layout */
+
+.about-achievement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+  margin-top: 40px;
+}
+
+.about-achievement-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-achievement-item.reverse .about-achievement-image {
+  order: 2;
+}
+
+.about-achievement-item.reverse .about-achievement-content {
+  order: 1;
+}
+
+.about-achievement-image {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e9edf3;
+  border-left: 5px solid #f28c28;
+}
+
+.about-achievement-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-achievement-content {
+  padding: 20px;
+}
+
+.about-achievement-content span {
+  color: #e87520;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.about-achievement-content h3 {
+  color: #12315a;
+  font-size: 24px;
+  margin: 12px 0;
+}
+
+.about-achievement-content p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .about-achievement-item {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .about-achievement-item.reverse .about-achievement-image,
+  .about-achievement-item.reverse .about-achievement-content {
+    order: initial;
+  }
+
+  .about-achievement-image {
+    height: 230px;
+  }
+
+  .about-achievement-content {
+    padding: 10px 5px;
+  }
+}
+
+
+/* Public Disclosure PDF */
+
+.about-disclosure-section {
+  padding: 75px 0;
+  background: #ffffff;
+}
+
+.about-pdf-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 15px;
+  background: #f7f9fc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(6, 29, 73, 0.09);
+}
+
+.about-pdf-container iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  background: #e9edf3;
+}
+
+.about-pdf-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #0756a4;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.about-pdf-button:hover {
+  background: #ed922f;
+}
+
+/* Training Approach */
+
+.about-training-section {
+  padding: 75px 0;
+  background: #f7f9fc;
+}
+
+.about-training-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-training-card {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  border-bottom: 4px solid #ed922f;
+  box-shadow: 0 6px 22px rgba(6, 29, 73, 0.07);
+  transition: transform 0.25s ease;
+}
+
+.about-training-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .about-vmo-grid,
+  .about-training-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-achievement-placeholder {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-subnav-container {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-banner {
+  padding: 28px 18px;
+}
+  .about-banner h1 {
+    font-size: 29px;
+  }
+
+  .about-page h2 {
+    font-size: 25px;
+  }
+
+  .about-vmo-grid,
+  .about-training-grid,
+  .about-achievement-placeholder {
+    grid-template-columns: 1fr;
+  }
+
+  .about-intro-section,
+  .about-ncc-section,
+  .about-vision-section,
+  .about-achievements-section,
+  .about-disclosure-section,
+  .about-training-section {
+    padding: 45px 18px;
+  }
+
+  .about-pdf-container {
+    padding: 7px;
+  }
+
+  .about-pdf-container iframe {
+    height: 550px;
+  }
+}

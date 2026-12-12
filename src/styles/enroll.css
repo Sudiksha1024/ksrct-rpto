@@ -1,0 +1,491 @@
+
+/* Enroll Page */
+
+.enroll-page {
+  font-family: inherit;
+  color: #17243a;
+}
+
+/* Banner */
+.enroll-banner {
+  background: linear-gradient(120deg, #061d49, #0756a4);
+  color: #ffffff;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.enroll-banner span {
+  color: #ed922f;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.enroll-banner h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.enroll-banner p {
+  font-size: 17px;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Course Selection */
+.enroll-courses-section {
+  padding: 65px 0;
+  background: #f7f9fc;
+}
+
+.enroll-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.enroll-heading h2,
+.enroll-information-section h2 {
+  color: #061d49;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.enroll-heading p {
+  color: #657187;
+}
+
+.enroll-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.enroll-course-card {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  border-top: 4px solid #ed922f;
+  box-shadow: 0 5px 20px rgba(6, 29, 73, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.enroll-course-card:hover {
+  transform: translateY(-5px);
+}
+
+.enroll-course-card h3 {
+  color: #061d49;
+  font-size: 21px;
+  margin: 0 0 15px;
+}
+
+.enroll-duration {
+  display: inline-block;
+  background: #fff1df;
+  color: #b9650d;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.enroll-course-card p {
+  color: #657187;
+  line-height: 1.7;
+}
+
+/* Enrolment Information */
+.enroll-information-section {
+  padding: 65px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.enroll-information-section > .container > p {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  color: #657187;
+  line-height: 1.7;
+}
+
+.enroll-notice {
+  max-width: 750px;
+  margin: auto;
+  padding: 25px;
+  background: #fff4e6;
+  border-left: 5px solid #ed922f;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.enroll-notice strong {
+  color: #061d49;
+  font-size: 18px;
+}
+
+.enroll-notice p {
+  color: #657187;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Contact Section */
+.enroll-contact-section {
+  background: #061d49;
+  color: #ffffff;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.enroll-contact-section h2 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.enroll-contact-section p {
+  color: #dce5f2;
+  margin-bottom: 25px;
+}
+
+.enroll-contact-button {
+  display: inline-block;
+  background: #ed922f;
+  color: #ffffff;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.enroll-contact-button:hover {
+  background: #d77b19;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .enroll-course-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .enroll-banner {
+  padding: 28px 18px;
+}.enroll-banner h1 {
+    font-size: 29px;
+  }
+
+  .enroll-course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enroll-courses-section,
+  .enroll-information-section {
+    padding: 45px 18px;
+  }
+}
+
+/* Registration Button */
+
+.enroll-register-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 22px;
+  background: #0756a4;
+  color: #ffffff;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.enroll-register-button:hover {
+  background: #ed922f;
+  transform: translateY(-2px);
+}
+
+.enroll-register-button.disabled {
+  background: #9aa8b8;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.enroll-register-button.disabled:hover {
+  background: #9aa8b8;
+  transform: none;
+}
+
+/* Eligibility and Requirements */
+
+.enroll-eligibility-section {
+  padding: 55px 0 35px;
+  background: #ffffff;
+}
+
+.enroll-requirements-section {
+  padding: 35px 0 55px;
+  background: #f7f9fc;
+}
+
+.enroll-eligibility-section .enroll-heading,
+.enroll-requirements-section .enroll-heading {
+  margin-bottom: 28px;
+}
+
+.enroll-eligibility-section .enroll-notice,
+.enroll-requirements-section .enroll-notice {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px 30px;
+  background: #ffffff;
+  border-left: 5px solid #ed922f;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(6, 29, 73, 0.07);
+}
+
+.enroll-eligibility-section .enroll-notice p,
+.enroll-requirements-section .enroll-notice p {
+  line-height: 1.7;
+  color: #657187;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .enroll-eligibility-section,
+  .enroll-requirements-section {
+    padding: 35px 18px;
+  }
+
+  .enroll-eligibility-section .enroll-notice,
+  .enroll-requirements-section .enroll-notice {
+    padding: 20px;
+  }
+}
+
+/* =====================================
+   PREMIUM COURSE REGISTRATION PANELS
+===================================== */
+
+.enroll-section-label {
+  display: inline-block;
+  color: #ed922f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.enroll-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.enroll-course-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(6, 29, 73, 0.09);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.enroll-course-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 38px rgba(6, 29, 73, 0.15);
+}
+
+/* Course Header */
+
+.enroll-card-header {
+  background: linear-gradient(135deg, #061d49, #0756a4);
+  color: #ffffff;
+  padding: 27px 24px 25px;
+  min-height: 245px;
+  position: relative;
+}
+
+.enroll-card-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.enroll-course-number {
+  color: #ed922f;
+  font-size: 30px;
+  font-weight: 800;
+  opacity: 0.95;
+}
+
+.enroll-course-category {
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  padding: 7px 10px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.enroll-card-header h3 {
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.enroll-card-header p {
+  color: #dce7f7;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+
+.enroll-card-header .enroll-duration {
+  background: #ed922f;
+  color: #ffffff;
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+/* Course Body */
+
+.enroll-card-body {
+  padding: 25px 23px 26px;
+}
+
+.enroll-card-body h4 {
+  color: #061d49;
+  font-size: 17px;
+  margin: 0 0 18px;
+}
+
+.enroll-curriculum-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.enroll-curriculum-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid #edf0f5;
+  color: #4e5d73;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.enroll-curriculum-number {
+  flex-shrink: 0;
+  color: #ed922f;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Fee Display */
+
+.enroll-fee-section {
+  margin-top: 25px;
+  padding-top: 22px;
+  border-top: 2px solid #edf0f5;
+}
+
+.enroll-fee-section h4 {
+  margin-bottom: 14px;
+}
+
+.enroll-fee-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.enroll-fee-box {
+  background: #f3f6fb;
+  border: 1px solid #e2e9f3;
+  border-radius: 9px;
+  padding: 15px 10px;
+  text-align: center;
+}
+
+.enroll-fee-box span {
+  display: block;
+  color: #657187;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.enroll-fee-box strong {
+  color: #0756a4;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.enroll-fee-note {
+  color: #8792a3;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 12px 0 0;
+}
+
+/* Registration Button */
+
+.enroll-card-body .enroll-register-button {
+  display: block;
+  text-align: center;
+  margin-top: 22px;
+  padding: 14px 12px;
+  background: #ed922f;
+  color: #ffffff;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.enroll-card-body .enroll-register-button:hover {
+  background: #0756a4;
+  transform: translateY(-2px);
+}
+
+.enroll-card-body .enroll-register-button.disabled,
+.enroll-card-body .enroll-register-button.disabled:hover {
+  background: #9aa8b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1100px) {
+  .enroll-course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .enroll-course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enroll-card-header {
+    min-height: auto;
+  }
+
+  .enroll-card-body {
+    padding: 22px 19px;
+  }
+}

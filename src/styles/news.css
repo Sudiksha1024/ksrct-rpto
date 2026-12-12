@@ -1,0 +1,157 @@
+
+/* News & Updates Page */
+
+.news-page {
+  font-family: inherit;
+  color: #26364a;
+}
+
+/* Page Banner */
+
+.news-banner {
+  background: linear-gradient(120deg, #061d49, #0756a4);
+  color: #ffffff;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.news-banner span {
+  color: #f5a044;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.news-banner h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+
+.news-banner p {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Secondary Navigation */
+
+.news-subnav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.news-subnav .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  overflow-x: auto;
+}
+
+.news-subnav a {
+  color: #17365f;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.news-subnav a:hover {
+  color: #e87520;
+}
+
+/* Section Headings */
+
+.news-intro-section {
+  padding: 55px 0 20px;
+}
+
+.news-content-section {
+  padding: 55px 0;
+  scroll-margin-top: 90px;
+}
+
+.news-alt-section {
+  background: #f7f8fb;
+}
+
+.news-section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.news-section-heading span {
+  color: #e87520;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.news-section-heading h2 {
+  color: #17365f;
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.news-section-heading p {
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Empty State */
+
+.news-empty-state {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 35px 25px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  border-left: 4px solid #e87520;
+  border-radius: 10px;
+}
+
+.news-empty-state h3 {
+  color: #17365f;
+  font-size: 19px;
+  margin: 0 0 10px;
+}
+
+.news-empty-state p {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .news-banner {
+  padding: 28px 18px;
+}
+  .news-banner h1 {
+    font-size: 28px;
+  }
+
+  .news-subnav .container {
+    justify-content: flex-start;
+    gap: 22px;
+  }
+
+  .news-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .news-content-section {
+    padding: 40px 0;
+  }
+}

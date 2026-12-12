@@ -1,0 +1,190 @@
+
+/* Training Program Page */
+
+.training-program-page {
+  font-family: inherit;
+  color: #17243a;
+}
+
+/* Page Banner */
+.training-page-banner {
+  background: linear-gradient(120deg, #061d49, #0756a4);
+  color: #ffffff;
+  padding: 35px 0;
+  text-align: center;
+}
+
+.training-page-banner span {
+  color: #ed922f;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.training-page-banner h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.training-page-banner p {
+  font-size: 17px;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Training Categories */
+.training-courses-section {
+  padding: 65px 0;
+  background: #f7f9fc;
+}
+
+.training-page-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.training-page-heading h2,
+.training-schedule-section h2 {
+  color: #061d49;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.training-page-heading p {
+  color: #657187;
+  font-size: 16px;
+}
+
+.training-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.training-course-card {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  border-top: 4px solid #ed922f;
+  box-shadow: 0 5px 20px rgba(6, 29, 73, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: block;
+text-decoration: none;
+color: inherit;
+cursor: pointer;
+}
+
+.training-course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(6, 29, 73, 0.13);
+}
+
+.training-course-card h3 {
+  color: #061d49;
+  font-size: 21px;
+  margin: 0 0 15px;
+}
+
+.training-course-duration {
+  display: inline-block;
+  background: #fff1df;
+  color: #b9650d;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.training-course-card p {
+  color: #657187;
+  line-height: 1.7;
+  min-height: 80px;
+}
+
+.training-course-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #0756a4;
+  font-weight: 700;
+}
+
+.training-course-card:hover .training-course-link {
+  color: #ed922f;
+}
+
+.training-course-card a:hover {
+  color: #ed922f;
+}
+
+/* Training Schedule */
+.training-schedule-section {
+  padding: 65px 0;
+  text-align: center;
+  background: #ffffff;
+}
+
+.training-schedule-section p {
+  color: #657187;
+  font-size: 16px;
+}
+
+/* Enrolment Call to Action */
+.training-enroll-section {
+  background: #061d49;
+  color: #ffffff;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.training-enroll-section h2 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.training-enroll-section p {
+  color: #dce5f2;
+  margin-bottom: 25px;
+}
+
+.training-enroll-section a {
+  display: inline-block;
+  background: #ed922f;
+  color: #ffffff;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.training-enroll-section a:hover {
+  background: #d77b19;
+}
+
+/* Responsive Layout */
+@media (max-width: 900px) {
+  .training-course-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .training-page-banner {
+  padding: 28px 18px;
+}
+
+  .training-page-banner h1 {
+    font-size: 29px;
+  }
+
+  .training-course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-courses-section,
+  .training-schedule-section {
+    padding: 45px 0;
+  }
+}

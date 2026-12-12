@@ -110,222 +110,220 @@ export default function NCCHome() {
 
 
       {/* Why Choose Us */}
-      <section
-        id="why-choose-us"
-        className="section section-alt"
-      >
-        <div className="container">
-          <h2
-            className="golden-heading"
-            style={{ textAlign: 'center' }}
-          >
-            Why Choose Our RPTO?
-          </h2>
+<section id="why-choose-us" className="rpto-why-section">
+  <div className="container">
 
-          <p
-            style={{
-              textAlign: 'center',
-              color: '#64748b',
-              marginBottom: '35px',
-            }}
-          >
-            Building practical knowledge and responsible drone pilots.
+    <div className="rpto-why-heading">
+      <h2>Why Choose Our RPTO?</h2>
+      <p>Building practical knowledge and responsible drone pilots.</p>
+    </div>
+
+    
+<div className="rpto-feature-grid">
+  {features.map((feature, index) => (
+    <Link
+      to="/rpto/training-program"
+      className="rpto-feature-card"
+      key={feature.title}
+    >
+      
+
+      <h3>{feature.title}</h3>
+
+      <p>{feature.description}</p>
+
+      <span className="rpto-feature-link">
+        Explore Training Program →
+      </span>
+    </Link>
+  ))}
+</div>
+
+
+    <div className="rpto-why-action">
+      <Link to="/rpto/training-program" className="rpto-ksrct-button">
+        Explore Training Program
+      </Link>
+    </div>
+
+  </div>
+</section>
+
+
+{/* Enroll */}
+<section id="enroll" className="rpto-enroll-section">
+  <div className="container">
+    <div className="rpto-enroll-content">
+
+      <span className="rpto-enroll-label">
+        REMOTE PILOT TRAINING
+      </span>
+
+      <h2>Start Your Drone Training Journey</h2>
+
+      <p>
+        Interested in learning about drone technology and remote pilot operations? Explore our training opportunities and enrolment process.
+      </p>
+
+      <Link to="/rpto/enroll" className="rpto-enroll-button">
+        Enroll Now <span>→</span>
+      </Link>
+
+    </div>
+
+    <div className="rpto-enroll-decoration">
+      <div className="rpto-enroll-circle">
+        <span>RPTO</span>
+        <strong>DRONE<br />TRAINING</strong>
+        <small>5 TN AIR SQN TECH NCC</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      
+{/* Training Overview */}
+<section id="training-overview" className="rpto-training-section">
+  <div className="container">
+
+    <div className="rpto-training-header">
+      <span>SMALL &amp; MEDIUM CATEGORY DRONE</span>
+      <h2>About <strong>Training Program</strong></h2>
+    </div>
+
+    <div className="rpto-timeline">
+
+      <div className="rpto-timeline-item">
+        <div className="rpto-timeline-marker">1</div>
+
+        <div className="rpto-timeline-content">
+          <h3>Theory Classes</h3>
+          <p>
+            DGCA Rules and Regulations, Basic principles of flight,
+            Fixed wing / Rotary wing Operation and Aerodynamics,
+            Basic UAS Introduction...
           </p>
 
-          <div className="card-grid">
-            {features.map((feature) => (
-              <div className="official-card" key={feature.title}>
-                <h3
-                  style={{
-                    color: '#041836',
-                    fontSize: '1.15rem',
-                    marginBottom: '12px',
-                  }}
-                >
-                  {feature.title}
-                </h3>
-
-                <p
-                  style={{
-                    color: '#64748b',
-                    lineHeight: 1.7,
-                  }}
-                >
-                  {feature.description}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          <div style={{ textAlign: 'center', marginTop: '30px' }}>
-            <Link
-              to="/rpto/training-program"
-              className="btn btn-navy"
-            >
-              Explore Training Program
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Enroll */}
-      <section id="enroll" className="section">
-        <div className="container" style={{ textAlign: 'center' }}>
-          <h2 className="golden-heading">Start Your Drone Training Journey</h2>
-
-          <p
-            style={{
-              color: '#475569',
-              maxWidth: '750px',
-              margin: '15px auto 25px',
-              lineHeight: 1.8,
-            }}
-          >
-            Interested in learning about drone technology and remote pilot
-            operations? Explore our training opportunities and enrolment
-            process.
-          </p>
-
-          <Link
-            to="/rpto/enroll"
-            className="btn btn-navy"
-          >
-            Enroll Now
+          <Link to="/rpto/training-program">
+            Look more <span>→</span>
           </Link>
         </div>
-      </section>
+      </div>
 
-      {/* Training Overview */}
-      <section
-        id="training-overview"
-        className="section section-alt"
-      >
-        <div className="container">
-          <h2 className="golden-heading">About Our Training Program</h2>
+      <div className="rpto-timeline-item">
+        <div className="rpto-timeline-marker">2</div>
 
-          <p
-            style={{
-              color: '#475569',
-              lineHeight: 1.8,
-              maxWidth: '900px',
-            }}
-          >
-            Our training program introduces participants to remotely
-            piloted aircraft systems, drone technology, operational
-            procedures and practical flying skills. Detailed course
-            information will be available on the Training Program page.
+        <div className="rpto-timeline-content">
+          <h3>Simulator Training</h3>
+          <p>
+            Identical UAS Flight training, Multiple Modes,
+            Various atmospheric conditions, Dynamic wind conditions...
           </p>
 
-          <ul className="ribbon-list">
-            {trainingHighlights.map((item) => (
-              <li className="ribbon-list-item" key={item}>
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-
-          <Link
-            to="/rpto/training-program"
-            className="btn btn-navy"
-            style={{ display: 'inline-block', marginTop: '20px' }}
-          >
-            View Full Training Program
+          <Link to="/rpto/training-program">
+            Look more <span>→</span>
           </Link>
         </div>
-      </section>
+      </div>
 
-      {/* Why We Get License */}
-      <section id="why-license" className="section">
-        <div className="container">
-          <h2 className="golden-heading">
-            Why We Get License
-          </h2>
+      <div className="rpto-timeline-item">
+        <div className="rpto-timeline-marker">3</div>
 
-          <p
-            style={{
-              color: '#475569',
-              lineHeight: 1.8,
-              maxWidth: '950px',
-            }}
-          >
-            Licensing and regulatory compliance are important for
-            ensuring safe, responsible and authorised drone operations.
-            This section will present the official RPTO licensing
-            information and the supporting details provided by the
-            organisation.
-          </p>
-        </div>
-      </section>
-
-      {/* Help Desk */}
-      <section
-        id="help-desk"
-        className="section section-alt"
-      >
-        <div className="container">
-          <h2
-            className="golden-heading"
-            style={{ textAlign: 'center' }}
-          >
-            Help Desk
-          </h2>
-
-          <p
-            style={{
-              textAlign: 'center',
-              color: '#64748b',
-              marginBottom: '30px',
-            }}
-          >
-            Have questions about our training programs or enrolment?
-            Contact our RPTO team.
+        <div className="rpto-timeline-content">
+          <h3>UAS Training</h3>
+          <p>
+            Pre flight training, Flying Training accompanied by
+            Instructor (Dual transmitters), UAS Flight maneuvers,
+            Take-off and Landing...
           </p>
 
-          <div
-            className="card-grid"
-            style={{ maxWidth: '900px', margin: '0 auto' }}
-          >
-            <div className="official-card">
-              <h3 style={{ color: '#041836' }}>Contact Information</h3>
-
-              <p style={{ color: '#475569', lineHeight: 1.9 }}>
-                <strong>Unit:</strong> 5 TN Air Sqn Tech NCC, Salem
-                <br />
-                <strong>Institution:</strong> K.S. Rangasamy College of Technology
-                <br />
-                <strong>Location:</strong> Tiruchengode, Namakkal, Tamil Nadu
-                <br />
-                <strong>Email:</strong>{' '}
-                <a href="mailto:airnccksrct@gmail.com">
-                  airnccksrct@gmail.com
-                </a>
-              </p>
-            </div>
-
-            <div className="official-card">
-              <h3 style={{ color: '#041836' }}>Need Assistance?</h3>
-
-              <p
-                style={{
-                  color: '#64748b',
-                  lineHeight: 1.8,
-                  marginBottom: '20px',
-                }}
-              >
-                For enquiries regarding training, eligibility and
-                enrolment, send your questions to the RPTO team.
-              </p>
-
-              <a
-                href="mailto:airnccksrct@gmail.com?subject=RPTO%20Enquiry"
-                className="btn btn-navy"
-              >
-                Contact RPTO
-              </a>
-            </div>
-          </div>
+          <Link to="/rpto/training-program">
+            Look more <span>→</span>
+          </Link>
         </div>
-      </section>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+      
+{/* Why We Get License */}
+<section id="why-license" className="rpto-license-section">
+  <div className="container">
+
+    <div className="rpto-license-heading">
+      <span>KNOW THE IMPORTANCE</span>
+      <h2>Why We Get <strong>License</strong></h2>
+      <p>
+        Understanding the importance of licensing in safe and
+        responsible drone operations.
+      </p>
+    </div>
+
+    <div className="rpto-license-grid">
+
+      <div className="rpto-license-card license-card-one">
+        <div className="rpto-license-icon">⚖</div>
+        <span className="rpto-license-number">01</span>
+        <h3>Regulatory Compliance</h3>
+        <p>
+          Licensing helps ensure compliance with applicable
+          drone regulations and requirements.
+        </p>
+      </div>
+
+      <div className="rpto-license-card license-card-two">
+        <div className="rpto-license-icon">✓</div>
+        <span className="rpto-license-number">02</span>
+        <h3>Safe Operations</h3>
+        <p>
+          Promotes safe and responsible practices during
+          drone operations.
+        </p>
+      </div>
+
+      <div className="rpto-license-card license-card-three">
+        <div className="rpto-license-icon">✈</div>
+        <span className="rpto-license-number">03</span>
+        <h3>Responsible Piloting</h3>
+        <p>
+          Supports awareness of responsible remote pilot
+          operations.
+        </p>
+      </div>
+
+      <div className="rpto-license-card license-card-four">
+        <div className="rpto-license-icon">▣</div>
+        <span className="rpto-license-number">04</span>
+        <h3>Authorised Operations</h3>
+        <p>
+          Licensing is important for ensuring authorised
+          drone operations.
+        </p>
+      </div>
+
+      <div className="rpto-license-card license-card-five">
+        <div className="rpto-license-icon">◎</div>
+        <span className="rpto-license-number">05</span>
+        <h3>Official Information</h3>
+        <p>
+          Refer to official RPTO licensing information and
+          supporting regulatory details.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+      
+
+
     </div>
   );
 }
