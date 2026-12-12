@@ -1,0 +1,105 @@
+/* Responsive Design Styles */
+
+/* Media Queries for Tablets and Below */
+@media (max-width: 1199px) {
+  .hero-grid,
+  .aeromodelling-detail,
+  .drone-dual-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Devices (below 768px) */
+@media (max-width: 767px) {
+  .top-bar-contact {
+    display: none;
+  }
+
+  .header-title-main {
+    font-size: 1.2rem;
+  }
+
+  .header-title-sub {
+    font-size: 0.75rem;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .motto-text {
+    font-size: 1.6rem;
+  }
+
+  /* Gallery Single Column on Mobile */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Blog Cards Single Column on Mobile */
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Timeline Horizontal to Vertical Transition on Mobile */
+  .timeline-horizontal {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .timeline-horizontal::before {
+    top: 0;
+    bottom: 0;
+    left: 24px;
+    width: 2px;
+    height: 100%;
+  }
+
+  .timeline-step {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 16px;
+  }
+
+  .timeline-number {
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .nominal-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-filter-group {
+    flex-direction: column;
+  }
+
+  .input-search {
+    min-width: 100%;
+  }
+
+  .chat-panel {
+    width: calc(100vw - 40px);
+    right: -10px;
+  }
+}

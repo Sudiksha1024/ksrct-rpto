@@ -1,0 +1,174 @@
+/* Header Styles - Reference Website Match (KSRCT Inspired) */
+
+/* Top Dark Header Bar */
+.top-bar {
+  background-color: var(--color-navy-dark);
+  color: #e2e8f0;
+  padding: 8px 0;
+  font-size: 0.825rem;
+  border-bottom: 2px solid var(--color-orange);
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  color: var(--color-orange);
+}
+
+.top-bar-ticker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.badge-new {
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
+
+.top-bar-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.top-bar-socials a {
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  transition: var(--transition);
+}
+
+.top-bar-socials a:hover {
+  color: var(--color-orange);
+}
+
+/* Main White Header Bar */
+.main-header {
+  background-color: var(--color-white);
+  color: var(--color-text-dark);
+  padding: 16px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none !important;
+}
+
+.logo-placeholder {
+  width: 56px;
+  height: 56px;
+  background-color: var(--color-white);
+  border: 2px solid var(--color-navy);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  font-size: 0.65rem;
+  font-weight: bold;
+  color: var(--color-navy);
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-titles {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-title-main {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-royal-blue);
+  line-height: 1.1;
+  letter-spacing: 0.5px;
+}
+
+.header-title-sub {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Header Navigation Links on White Header */
+.header-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-nav-item {
+  position: relative;
+}
+
+.header-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 14px;
+  color: #334155;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+  border-radius: var(--border-radius-sm);
+  transition: var(--transition);
+}
+
+.header-nav-link:hover,
+.header-nav-link.active {
+  color: var(--color-royal-blue);
+  background-color: #f0f7ff;
+}
+
+.header-nav-link.air-wing-link {
+  color: var(--color-royal-blue);
+  font-weight: 700;
+}
+
+.dropdown-arrow {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+/* Mobile Hamburger Toggle */
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--color-border);
+  color: var(--color-navy);
+  padding: 8px;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+}

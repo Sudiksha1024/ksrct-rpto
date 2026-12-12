@@ -1,0 +1,343 @@
+/* Global CSS - Reference Website Theme (KSRCT Inspired Layout) */
+
+:root {
+  --color-navy: #041836;
+  --color-navy-dark: #00122e;
+  --color-navy-light: #0d2854;
+  --color-royal-blue: #0066cc;
+  --color-royal-blue-hover: #004fb3;
+  --color-orange: #d97706;
+  --color-orange-bright: #ff9800;
+  --color-gold: #e07b00;
+  --color-white: #ffffff;
+  --color-light-bg: #f8fafc;
+  --color-alt-bg: #f1f5f9;
+  --color-text: #334155;
+  --color-text-heading: #0066cc;
+  --color-text-dark: #0f172a;
+  --color-text-muted: #64748b;
+  --color-border: #cbd5e1;
+  --color-border-light: #e2e8f0;
+  --color-border-blue: #bfdbfe;
+  
+  --font-family: 'Poppins', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --container-max-width: 1280px;
+  
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 10px;
+  --border-radius-pill: 50px;
+  
+  --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --box-shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.1);
+  --transition: all 0.25s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text);
+  background-color: var(--color-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-royal-blue);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--color-royal-blue-hover);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+.section-alt {
+  background-color: var(--color-light-bg);
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: var(--border-radius-sm);
+}
+
+.badge-navy {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.badge-air-blue {
+  background-color: var(--color-royal-blue);
+  color: var(--color-white);
+}
+
+.badge-orange {
+  background-color: var(--color-orange);
+  color: var(--color-white);
+}
+
+.badge-outline {
+  border: 1px solid var(--color-border);
+  background-color: transparent;
+  color: var(--color-text-muted);
+}
+
+/* Institutional Placeholders */
+.placeholder-box {
+  background-color: #f1f5f9;
+  border: 2px dashed #94a3b8;
+  color: #475569;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  border-radius: var(--border-radius-md);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.placeholder-tag {
+  color: var(--color-navy);
+  background: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 22px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--border-radius-sm);
+  transition: var(--transition);
+  text-decoration: none !important;
+}
+
+.btn-navy {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.btn-navy:hover {
+  background-color: var(--color-navy-light);
+  color: var(--color-white);
+}
+
+.btn-orange {
+  background-color: var(--color-orange);
+  color: var(--color-white);
+}
+
+.btn-orange:hover {
+  background-color: var(--color-gold);
+  color: var(--color-white);
+}
+
+.btn-air-blue {
+  background-color: var(--color-royal-blue);
+  color: var(--color-white);
+}
+
+.btn-air-blue:hover {
+  background-color: var(--color-royal-blue-hover);
+  color: var(--color-white);
+}
+
+.btn-outline {
+  border: 1px solid var(--color-royal-blue);
+  color: var(--color-royal-blue);
+  background-color: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-royal-blue);
+  color: var(--color-white);
+}
+
+.btn-sm {
+  padding: 6px 14px;
+  font-size: 0.825rem;
+}
+
+/* Golden Heading & Ribbon Bullet Points Format (Reference Image 4 Match) */
+.golden-heading {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #e07b00;
+  margin-bottom: 12px;
+}
+
+.ribbon-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ribbon-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 1rem;
+  color: var(--color-text-dark);
+  font-weight: 500;
+}
+
+.ribbon-icon {
+  width: 24px;
+  height: 24px;
+  color: #041836;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Year Wise Tab Switcher (Reference Image 2 & 5 Match) */
+.year-wise-wrapper {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.year-wise-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.year-tabs-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.year-tab-btn {
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #334155;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.year-tab-btn:hover {
+  color: var(--color-navy);
+}
+
+.year-tab-btn.active {
+  background-color: #041836;
+  color: #ffffff;
+  border-radius: var(--border-radius-sm);
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(4, 24, 54, 0.2);
+}
+
+/* Tables (Matching KSRCT reference blue accent table design) */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--border-radius-sm);
+  background-color: var(--color-white);
+  box-shadow: var(--box-shadow);
+}
+
+.official-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.925rem;
+}
+
+.official-table th {
+  background-color: #ffffff;
+  color: var(--color-royal-blue);
+  padding: 14px 18px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-border-blue);
+  font-size: 0.95rem;
+}
+
+.official-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--color-border-light);
+  color: var(--color-text-dark);
+}
+
+.official-table tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.official-table tr:hover {
+  background-color: #f0f7ff;
+}
+
+/* Card Layout */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.official-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--border-radius-md);
+  padding: 24px;
+  transition: var(--transition);
+}
+
+.official-card:hover {
+  border-color: var(--color-border-blue);
+  box-shadow: var(--box-shadow-hover);
+}
