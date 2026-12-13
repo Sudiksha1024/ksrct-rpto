@@ -54,16 +54,6 @@ export default function TrainingProgram() {
   return (
     <main className="training-program-page">
 
-      <section className="training-page-banner">
-        <div className="container">
-          
-          <h1>RPTO Training Programs</h1>
-          <p>
-            Develop your knowledge and practical skills
-            in Remote Pilot Aircraft Systems.
-          </p>
-        </div>
-      </section>
 
       <section className="training-courses-section">
         <div className="container">
